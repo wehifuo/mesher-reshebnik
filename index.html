@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#2563eb">
-  <meta name="description" content="Решебник Мещерского: два решения задачи с teor-meh.ru и exir.ru по номеру задачи">
+  <meta name="description" content="Решебник Мещерского: два решения задачи с teor-meh.ru и exir.ru, условие и рисунок из учебника, поиск по условию">
   <title>Решебник Мещерского — два решения</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" href="icons/icon-192.png">
@@ -17,13 +17,13 @@
 <body>
   <header>
     <h1>Решебник Мещерского</h1>
-    <p>Два решения одной задачи: <b>teor-meh.ru</b> и <b>exir.ru</b></p>
+    <p>Условие и рисунок из учебника + два решения: <b>teor-meh.ru</b> и <b>exir.ru</b></p>
   </header>
 
   <main>
     <form id="search-form" autocomplete="off">
-      <input id="num" name="num" type="text" inputmode="decimal" enterkeyhint="search"
-             placeholder="Номер задачи, например 14.1" aria-label="Номер задачи" autocapitalize="off" spellcheck="false">
+      <input id="num" name="num" type="search" inputmode="search" enterkeyhint="search"
+             placeholder="Номер задачи или слова из условия" aria-label="Номер задачи или слова из условия" autocapitalize="off" spellcheck="false">
       <button type="submit">Найти</button>
     </form>
     <p id="hint" class="hint"></p>
@@ -33,8 +33,20 @@
       <div class="chips" id="recent"></div>
     </div>
 
+    <section class="results hidden" id="search-results" aria-live="polite">
+      <h2 id="results-title"></h2>
+      <div id="results-list" class="results-list"></div>
+    </section>
+
     <section class="result hidden" id="result" aria-live="polite">
       <h2 id="task-title"></h2>
+      <article class="card book" id="card-book">
+        <div class="card-head">
+          <span class="source">Учебник</span>
+          <span class="book-page" id="book-page"></span>
+        </div>
+        <div class="card-body book-body" id="body-book"></div>
+      </article>
       <div class="cards">
         <article class="card teormeh" id="card-tm">
           <div class="card-head">
@@ -53,7 +65,7 @@
       </div>
     </section>
 
-    <footer>Решения загружаются с сайтов-источников · офлайн работает после первого открытия</footer>
+    <footer>Решения загружаются с сайтов-источников · условие и рисунок — из скана учебника · офлайн работает после первого открытия</footer>
   </main>
 
   <script src="app.js"></script>

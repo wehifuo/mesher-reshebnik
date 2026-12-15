@@ -3,3 +3,4 @@ exir.json
 scrape.err
 exir.err
 __pycache__/
+ocr/

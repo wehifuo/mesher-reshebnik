@@ -1,4 +1,4 @@
-var CACHE = "mesher-shell-v1";
+var CACHE = "mesher-shell-v3";
 var IMG_CACHE = "mesher-images-v1";
 var ASSETS = [
   "./",
@@ -7,6 +7,7 @@ var ASSETS = [
   "./app.js",
   "./manifest.webmanifest",
   "./data/index.json",
+  "./data/tasks.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon.png"
