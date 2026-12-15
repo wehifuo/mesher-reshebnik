@@ -372,7 +372,7 @@
         });
       });
       var nq = qKeys.length;
-      var minMatch = nq <= 1 ? 1 : Math.max(1, Math.ceil(nq * 0.5));
+      var minMatch = nq <= 2 ? nq : Math.max(2, Math.ceil(nq * 0.6));
       var qNorm = norm(query).replace(/\s+/g, " ").trim();
       var results = [];
       Object.keys(scores).forEach(function (num) {
